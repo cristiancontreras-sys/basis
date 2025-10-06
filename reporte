@@ -1,0 +1,39 @@
+How to Create an AI Agent and Publish it in Microsoft Teams
+Guide: How to Create an AI Agent and Publish it in Microsoft Teams
+Follow these steps to create your AI agent in Copilot Studio and share it with your team using Microsoft Teams.
+Step 1: Access Copilot Studio
+Go to this link to open Copilot Studio: https://copilotstudio.microsoft.com/environments/Default-513294a0-3e20-41b2-a970-6d30bf1546fa/home
+Step 2: Create a New Agent
+•
+In Copilot Studio, go to the Create tab.
+•
+Click on New agent to start creating your AI agent.
+Step 3: Add Agent Details
+•
+In the agent creation page, add your instruction prompt, description, and customize the agent’s image just like you did in the first guide.
+Step 4: Add Knowledge Sources
+•
+Go to the Knowledge tab to add links to your SharePoint or OneDrive folders containing the documentation your agent will use.
+•
+We recommend using OneDrive folders with your information, as this can avoid permission issues that may block the agent’s use or publication.
+Step 5: Set Up Microsoft Teams Channel
+•
+Switch to the Channels tab.
+•
+Select Microsoft Teams and then click Add channel.
+Step 6: Configure Channel Permissions
+•
+After creating the Microsoft Teams channel, click Edit details.
+•
+Add the necessary permissions to allow sharing the bot with other users or groups in Teams.
+Step 7: Add and Share Agent in Teams
+•
+Click See agent in Teams to open Microsoft Teams.
+•
+From there, you can add the agent to your team and share it with your members.
+SStep 8: Use the Agent in Teams
+•
+Once the agent is added to your groups, you and your team members can mention/tag the agent in conversations.
+•
+The agent will respond to questions based on the documentation you provided.
+If you follow these steps, you’ll have your AI agent running in Microsoft Teams, ready to support your team efficiently!
